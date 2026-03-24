@@ -65,7 +65,7 @@ SIMULATION_SEED: int = 42
 # Dashboard / Flask
 # ---------------------------------------------------------------------------
 FLASK_SECRET_KEY: str = os.getenv("FLASK_SECRET_KEY", "change-me-in-production")
-DASH_DEBUG: bool = os.getenv("DASH_DEBUG", "true").lower() == "true"
+DASH_DEBUG: bool = os.getenv("DASH_DEBUG", "false").lower() == "true"
 DASH_HOST: str = os.getenv("DASH_HOST", "0.0.0.0")
 DASH_PORT: int = int(os.getenv("DASH_PORT", "8050"))
 
